@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhantomOverlay e Attack Shark Profile Switcher · Vitordotpy</title>
+<meta name="description" content="Programas gratuitos e de código aberto para quem joga no PC: PhantomOverlay (monitor de hardware, overlay de FPS, benchmarks, Disk Info e Disk Mark) e Attack Shark Profile Switcher (troca o perfil do mouse ao abrir um jogo).">
+<meta property="og:title" content="PhantomOverlay · Attack Shark Profile Switcher">
+<meta property="og:description" content="Programas gratuitos e de código aberto para quem joga no PC.">
+<meta property="og:image" content="https://vitordotpy.github.io/img/po-dash.png">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="img/po-logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="#">
+      <img src="img/po-logo.png" alt="" width="22" height="22">
+      <span>Vitordotpy</span>
+    </a>
+    <nav class="nav">
+      <a href="#phantom" data-i18n="nav.phantom">PhantomOverlay</a>
+      <a href="#shark" data-i18n="nav.shark">Attack Shark</a>
+      <a href="#faq" data-i18n="nav.faq">Dúvidas</a>
+      <a href="https://github.com/Vitordotpy" class="gh" aria-label="GitHub">GitHub</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button data-lang="pt">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="hero wrap">
+  <p class="eyebrow" data-i18n="hero.eyebrow">GRÁTIS · CÓDIGO ABERTO · SEM PROPAGANDA</p>
+  <h1 data-i18n="hero.title">Ferramentas para quem joga no PC</h1>
+  <p class="lead" data-i18n="hero.lead">Veja tudo o que o seu hardware está fazendo enquanto joga, teste e cuide dos seus discos, e deixe o mouse trocar de perfil sozinho quando o jogo abre.</p>
+  <div class="hero-cards">
+    <a class="mini" href="#phantom">
+      <img src="img/po-logo.png" alt="" width="40" height="40" class="mini-ghost">
+      <span><b>PhantomOverlay</b><small data-i18n="hero.po">Monitor de hardware, overlay de FPS e benchmarks</small></span>
+    </a>
+    <a class="mini" href="#shark">
+      <img src="img/shark-logo.png" alt="" width="40" height="40">
+      <span><b>Attack Shark Profile Switcher</b><small data-i18n="hero.shark">Perfil do mouse automático em cada jogo</small></span>
+    </a>
+  </div>
+</section>
+
+<!-- ================= PhantomOverlay ================= -->
+<section id="phantom" class="product">
+  <div class="wrap">
+    <div class="product-head">
+      <img src="img/po-logo.png" alt="" width="56" height="56" class="ghost-big">
+      <div>
+        <h2>PhantomOverlay</h2>
+        <p class="sub" data-i18n="po.tagline">Monitor de hardware, overlay de FPS, benchmarks e ferramentas para o PC, num app só.</p>
+      </div>
+    </div>
+
+    <div class="shot-frame">
+      <img id="po-shot" src="img/po-dash.png" alt="Tela Visão geral do PhantomOverlay" width="1320" height="840">
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="on" data-shot="img/po-dash.png" data-i18n="po.tab.dash">Visão geral</button>
+      <button data-shot="img/po-overlay.png" data-i18n="po.tab.overlay">Overlay</button>
+      <button data-shot="img/po-bench.png" data-i18n="po.tab.bench">Benchmark</button>
+      <button data-shot="img/po-diskinfo.png">Disk Info</button>
+      <button data-shot="img/po-diskmark.png">Disk Mark</button>
+    </div>
+
+    <div class="features">
+      <div class="feat">
+        <h3 data-i18n="po.f1.t">Overlay de FPS no jogo</h3>
+        <p data-i18n="po.f1.d">FPS, frametime, 1% low e sensores de GPU, VRAM, CPU e RAM por cima do jogo, sem injetar nada nele. Em qualquer lugar da tela, com cores por limite e o tamanho de fonte que você quiser.</p>
+        <div class="game" aria-hidden="true">
+          <div class="ovl">
+            <div class="ovl-fps"><b>173</b> <i>FPS</i> <i>5.8 ms</i></div>
+            <div><i>1% low</i> <b>128</b></div>
+            <svg class="ovl-graph" viewBox="0 0 160 22" preserveAspectRatio="none"><polyline points="0,15 8,14 16,16 24,13 32,15 40,14 48,6 56,15 64,14 72,15 80,13 88,16 96,14 104,15 112,9 120,15 128,14 136,16 144,13 152,15 160,14"/></svg>
+            <div><i>GPU&nbsp;&nbsp;</i><b>93%</b>&nbsp; <b class="w">66 °C</b>&nbsp; <b>1920 MHz</b>&nbsp; <b>99 W</b></div>
+            <div><i>VRAM&nbsp;</i><b>5.4 GB</b></div>
+            <div><i>CPU&nbsp;&nbsp;</i><b>28%</b>&nbsp; <b>53 °C</b>&nbsp; <b>4.09 GHz</b>&nbsp; <b>37 W</b></div>
+            <div><i>RAM&nbsp;&nbsp;</i><b>18.4 GB</b></div>
+          </div>
+        </div>
+      </div>
+      <div class="feat">
+        <h3 data-i18n="po.f2.t">Leituras na barra de tarefas</h3>
+        <p data-i18n="po.f2.d">Temperatura e uso da CPU e da GPU sempre à mostra ao lado do relógio, mudando de cor quando esquenta.</p>
+        <div class="taskbar" aria-hidden="true">
+          <div class="tb-readouts">
+            <span><i>CPU:</i> <b>34%</b></span><span><i>GPU:</i> <b>57%</b></span>
+            <span><i>CPU:</i> <b class="warn">78°C</b></span><span><i>GPU:</i> <b>61°C</b></span>
+          </div>
+          <div class="tb-tray"><span class="chev">⌃</span><span class="ico">🎙</span><span class="ico">🔊</span><span class="clock">22:42<br><small>13/12/2026</small></span></div>
+        </div>
+      </div>
+      <div class="feat">
+        <h3 data-i18n="po.f3.t">Disk Info e Disk Mark</h3>
+        <p data-i18n="po.f3.d">S.M.A.R.T. completo de SATA, NVMe e USB, com saúde, temperatura e horas ligado. Teste de velocidade SEQ e RND com fila real, perfis e histórico.</p>
+      </div>
+      <div class="feat">
+        <h3 data-i18n="po.f4.t">Benchmarks e stress test</h3>
+        <p data-i18n="po.f4.d">Render de CPU, cena de jogo e ray tracing na GPU, memória e disco. Stress test com limite de temperatura e verificação de estabilidade de overclock.</p>
+      </div>
+      <div class="feat">
+        <h3 data-i18n="po.f5.t">Uso do espaço</h3>
+        <p data-i18n="po.f5.d">Mapa do que ocupa o disco, com zoom por pasta, cores por tipo de arquivo e a lista dos maiores itens.</p>
+      </div>
+      <div class="feat">
+        <h3 data-i18n="po.f6.t">E mais</h3>
+        <p data-i18n="po.f6.d">Biblioteca de jogos com perfis, detector de gargalo, teste de rede, otimização, programas da inicialização, drivers, iluminação RGB e portas COM para Arduino. Em português, inglês e espanhol, °C ou °F.</p>
+      </div>
+    </div>
+
+    <div class="download" id="po-download">
+      <div class="dl-info">
+        <h3 data-i18n="dl.title">Baixar</h3>
+        <p class="ver"><span data-i18n="dl.latest">Versão mais recente:</span> <b class="po-ver">…</b> <span class="po-date"></span></p>
+        <p class="small" data-i18n="po.req">Windows 10 ou 11 (64 bits). Atualiza sozinho. Linux experimental.</p>
+      </div>
+      <div class="dl-buttons">
+        <a class="btn primary" href="https://github.com/Vitordotpy/PhantomOverlay/releases/latest/download/PhantomOverlay-Setup-win-x64.exe">
+          <span data-i18n="dl.win">Baixar para Windows</span><small class="po-size-win">instalador .exe</small>
+        </a>
+        <a class="btn" href="https://github.com/Vitordotpy/PhantomOverlay/releases/latest/download/PhantomOverlay-Setup-linux-x64">
+          <span data-i18n="dl.linux">Linux (experimental)</span><small data-i18n="dl.linux.s">instalador x64</small>
+        </a>
+        <a class="btn" href="https://github.com/Vitordotpy/PhantomOverlay/releases/latest/download/PhantomOverlay-portable-win-x64.zip">
+          <span data-i18n="dl.portable">Versão portátil</span><small>.zip Windows</small>
+        </a>
+      </div>
+      <p class="dl-links">
+        <a href="https://github.com/Vitordotpy/PhantomOverlay/releases/latest" data-i18n="dl.notes">Novidades e todos os arquivos</a> ·
+        <a href="https://github.com/Vitordotpy/PhantomOverlay/releases/latest/download/SHA256SUMS.txt">SHA-256</a> ·
+        <a href="https://github.com/Vitordotpy/PhantomOverlay" data-i18n="dl.code">Código-fonte</a> ·
+        <a href="https://github.com/Vitordotpy/PhantomOverlay/issues/new/choose" data-i18n="dl.issue">Relatar um problema</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Attack Shark ================= -->
+<section id="shark" class="product shark">
+  <div class="wrap">
+    <div class="product-head">
+      <img src="img/shark-logo.png" alt="" width="56" height="56">
+      <div>
+        <h2>Attack Shark Profile Switcher</h2>
+        <p class="sub" data-i18n="sh.tagline">Abriu o jogo, o mouse vai para o perfil de jogo. Fechou, volta para o do dia a dia. Sozinho.</p>
+      </div>
+    </div>
+
+    <div class="shark-grid">
+      <div class="shark-shots">
+        <img src="img/shark-screenshot2.png" alt="Aviso de troca de perfil ao abrir o CS2" width="326" height="126" loading="lazy">
+        <img src="img/shark-screenshot1.png" alt="Menu do ícone na bandeja" width="327" height="342" loading="lazy">
+      </div>
+      <div class="features two">
+        <div class="feat">
+          <h3 data-i18n="sh.f1.t">Perfil por jogo</h3>
+          <p data-i18n="sh.f1.d">Ex.: 1000 Hz e DPI de mira no jogo, 500 Hz no dia a dia para economizar bateria. Detecta jogos da Steam, Epic e outros.</p>
+        </div>
+        <div class="feat">
+          <h3 data-i18n="sh.f2.t">V8 e X6</h3>
+          <p data-i18n="sh.f2.d">Fala direto com o mouse pelo receptor USB: o software oficial não precisa ficar aberto.</p>
+        </div>
+        <div class="feat">
+          <h3 data-i18n="sh.f3.t">Tudo configurável</h3>
+          <p data-i18n="sh.f3.d">DPI, polling, iluminação, botões remapeados, macros de teclado e bateria do X6, numa tela de configurações com abas.</p>
+        </div>
+        <div class="feat">
+          <h3 data-i18n="sh.f4.t">Seis idiomas</h3>
+          <p data-i18n="sh.f4.d">Português, inglês, espanhol, chinês, japonês e russo. Windows e Linux, e se atualiza sozinho.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="download">
+      <div class="dl-info">
+        <h3 data-i18n="dl.title">Baixar</h3>
+        <p class="ver"><span data-i18n="dl.latest">Versão mais recente:</span> <b class="sh-ver">…</b> <span class="sh-date"></span></p>
+        <p class="small" data-i18n="sh.req">Windows 10 ou 11, sem precisar de administrador. Linux pelo install.sh.</p>
+      </div>
+      <div class="dl-buttons">
+        <a class="btn primary shark-btn" href="https://github.com/Vitordotpy/Attack-Shark-Profile-Switcher/releases/latest/download/Instalar.Attack.Shark.exe">
+          <span data-i18n="dl.win">Baixar para Windows</span><small class="sh-size-win">instalador .exe</small>
+        </a>
+        <a class="btn" href="https://github.com/Vitordotpy/Attack-Shark-Profile-Switcher#instala%C3%A7%C3%A3o-no-linux">
+          <span>Linux</span><small data-i18n="dl.linux.sh">install.sh</small>
+        </a>
+      </div>
+      <p class="dl-links">
+        <a href="https://github.com/Vitordotpy/Attack-Shark-Profile-Switcher/releases/latest" data-i18n="dl.notes">Novidades e todos os arquivos</a> ·
+        <a href="https://github.com/Vitordotpy/Attack-Shark-Profile-Switcher" data-i18n="dl.code">Código-fonte</a> ·
+        <a href="https://github.com/Vitordotpy/Attack-Shark-Profile-Switcher/issues/new/choose" data-i18n="dl.issue">Relatar um problema</a>
+      </p>
+      <p class="small muted" data-i18n="sh.disclaimer">Projeto independente, sem ligação com a fabricante Attack Shark.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Dúvidas ================= -->
+<section id="faq" class="wrap faq">
+  <h2 data-i18n="faq.title">Dúvidas comuns</h2>
+  <details>
+    <summary data-i18n="faq.q1">O Windows mostrou "O Windows protegeu o computador". É seguro?</summary>
+    <p data-i18n="faq.a1">Aparece porque os instaladores não têm assinatura digital paga. Clique em "Mais informações" e "Executar assim mesmo". O código é aberto, e cada versão do PhantomOverlay traz o SHA-256 dos arquivos para conferir o download.</p>
+  </details>
+  <details>
+    <summary data-i18n="faq.q2">É grátis mesmo?</summary>
+    <p data-i18n="faq.a2">Sim. Os dois programas são gratuitos, sem propaganda e de código aberto (licença MIT).</p>
+  </details>
+  <details>
+    <summary data-i18n="faq.q3">Por que o PhantomOverlay pede administrador?</summary>
+    <p data-i18n="faq.a3">Para ler os sensores da CPU, a saúde dos discos e o FPS dos jogos. Para temperatura e consumo da CPU, o app oferece instalar o driver PawnIO com um clique.</p>
+  </details>
+  <details>
+    <summary data-i18n="faq.q4">Como atualizo?</summary>
+    <p data-i18n="faq.a4">Os dois procuram versões novas sozinhos e se atualizam mantendo suas configurações. Também dá para baixar de novo aqui e instalar por cima.</p>
+  </details>
+  <details>
+    <summary data-i18n="faq.q5">Achei um problema ou tenho uma ideia</summary>
+    <p><span data-i18n="faq.a5">Abra uma issue no GitHub do programa: há formulários prontos para problemas, ideias e dúvidas.</span>
+      <a href="https://github.com/Vitordotpy/PhantomOverlay/issues/new/choose">PhantomOverlay</a> ·
+      <a href="https://github.com/Vitordotpy/Attack-Shark-Profile-Switcher/issues/new/choose">Attack Shark</a></p>
+  </details>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><span data-i18n="foot.made">Feito por</span> <a href="https://github.com/Vitordotpy">Vitordotpy</a> · <span data-i18n="foot.license">Código aberto, licença MIT.</span></p>
+    <p class="muted small" data-i18n="foot.credits">PhantomOverlay é baseado no ResetExplode; Attack Shark Profile Switcher é baseado no projeto de alexandrewillame.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
